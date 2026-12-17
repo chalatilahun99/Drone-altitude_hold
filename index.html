@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drone altitude hold (PID)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Drone altitude hold</h1>
+<canvas id="view" width="640" height="300"></canvas>
+<p id="info"></p>
+<label>Target height <input id="target" type="range" min="1" max="18" value="10"></label>
+<label>P <input id="kp" type="range" min="0" max="20" step="0.5" value="8"></label>
+<label>I <input id="ki" type="range" min="0" max="10" step="0.5" value="4"></label>
+<label>D <input id="kd" type="range" min="0" max="15" step="0.5" value="5"></label>
+<button id="gust">Wind gust</button>
+<button id="reset">Reset</button>
+
+<script src="script.js"></script>
+</body>
+</html>

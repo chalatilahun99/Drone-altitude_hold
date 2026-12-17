@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; max-width: 640px; margin: auto; padding: 16px; background: #fff; color: #17212b; }
+canvas { width: 100%; border: 1px solid #889; }
+label { display: block; margin: 8px 0; }
+input { width: 55%; vertical-align: middle; }
